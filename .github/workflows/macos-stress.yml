@@ -3,8 +3,9 @@ name: macOS memory check
 # Debug aid: the real processor and editor under AddressSanitizer, through every block size, rate and layout.
 on:
   workflow_dispatch:
+  pull_request:
   push:
-    branches: [macos]
+    branches: [voidworm]
 
 jobs:
   asan:
