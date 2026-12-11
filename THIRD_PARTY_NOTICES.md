@@ -6,12 +6,12 @@ The VOIDWORM licence does not replace or modify the licences of third-party comp
 
 ## JUCE
 
-VOIDWORM uses JUCE 8.0.8 as a Git submodule:
+VOIDWORM uses JUCE 8.0.17-security as a Git submodule:
 
 - Repository: <https://github.com/juce-framework/JUCE>
-- Pinned commit: `d6181bde38d858c283c3b7bf699ce6340c050b5d`
+- Pinned commit: `dabd5ad13cd869cba41046947fffc8e5ce5cd662`
 - Path: `vendor/JUCE`
-- Licence information: <https://github.com/juce-framework/JUCE/blob/8.0.8/LICENSE.md>
+- Licence information: <https://github.com/juce-framework/JUCE/blob/8.0.17-security/LICENSE.md>
 
 JUCE Framework modules are offered by their copyright holder under the GNU Affero General Public License v3 and a separate commercial JUCE licence. VOIDWORM uses the AGPLv3 option. JUCE is not relicensed by VOIDWORM or LWNX DSP.
 
