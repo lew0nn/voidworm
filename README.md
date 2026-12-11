@@ -10,7 +10,7 @@
   <a href="https://github.com/lew0nn/voidworm/releases/tag/v1.2.0"><img alt="Version 1.2.0, open release" src="https://img.shields.io/badge/version-1.2.0-8A00E6?style=flat-square&amp;labelColor=201726"></a>
   <a href="#download"><img alt="Windows x64 downloads" src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&amp;labelColor=17202A"></a>
   <a href="#download"><img alt="VST3 and Standalone downloads" src="https://img.shields.io/badge/formats-VST3%20%7C%20Standalone-FF0051?style=flat-square&amp;labelColor=28171D"></a>
-  <a href="https://github.com/juce-framework/JUCE/releases/tag/8.0.8"><img alt="JUCE 8.0.8" src="https://img.shields.io/badge/JUCE-8.0.8-00A8B5?style=flat-square&amp;labelColor=152326"></a>
+  <a href="https://github.com/juce-framework/JUCE/releases/tag/8.0.17-security"><img alt="JUCE 8.0.17-security" src="https://img.shields.io/badge/JUCE-8.0.17--security-00A8B5?style=flat-square&amp;labelColor=152326"></a>
   <a href="CMakeLists.txt"><img alt="C++17 project definition" src="https://img.shields.io/badge/C%2B%2B-17-F0A030?style=flat-square&amp;labelColor=282116"></a>
   <a href="LICENSE"><img alt="GNU AGPL v3 license" src="https://img.shields.io/badge/license-AGPL%203.0-7ED321?style=flat-square&amp;labelColor=182519&amp;logo=gnu&amp;logoColor=white"></a>
   <a href="https://github.com/lew0nn/voidworm/releases/latest"><img alt="Total VOIDWORM release downloads" src="https://img.shields.io/github/downloads/lew0nn/voidworm/total?style=flat-square&amp;label=downloads&amp;labelColor=1C0B36&amp;color=7340D8&amp;logo=github&amp;logoColor=white"></a>
@@ -180,7 +180,7 @@ dist/VOIDWORM.vst3
 dist/VOIDWORM.exe
 ```
 
-Built with C++17, JUCE 8.0.8, and CMake.
+Built with C++17, JUCE 8.0.17-security, and CMake.
 
 </details>
 
