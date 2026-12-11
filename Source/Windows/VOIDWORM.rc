@@ -14,10 +14,10 @@ BEGIN
     BEGIN
       VALUE "CompanyName", "LWNX DSP\0"
       VALUE "FileDescription", "VOIDWORM\0"
-      VALUE "FileVersion", "1.2.0.0\0"
+      VALUE "FileVersion", "1.2.1.0\0"
       VALUE "LegalCopyright", "© 2026 lewonn / LWNX DSP\0"
       VALUE "ProductName", "VOIDWORM\0"
-      VALUE "ProductVersion", "1.2.0.0\0"
+      VALUE "ProductVersion", "1.2.1.0\0"
     END
   END
   BLOCK "VarFileInfo"
