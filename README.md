@@ -7,9 +7,9 @@
 <p align="center"><em>Source-reactive industrial distortion for Windows.</em></p>
 
 <p align="center">
-  <a href="https://github.com/lew0nn/voidworm/releases/tag/v1.2.0"><img alt="Version 1.2.0, open release" src="https://img.shields.io/badge/version-1.2.0-8A00E6?style=flat-square&amp;labelColor=201726"></a>
-  <a href="#download"><img alt="Windows x64 downloads" src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square&amp;labelColor=17202A"></a>
-  <a href="#download"><img alt="VST3 and Standalone downloads" src="https://img.shields.io/badge/formats-VST3%20%7C%20Standalone-FF0051?style=flat-square&amp;labelColor=28171D"></a>
+  <a href="https://github.com/lew0nn/voidworm/releases/tag/v1.2.1"><img alt="Version 1.2.1, open release" src="https://img.shields.io/badge/version-1.2.1-8A00E6?style=flat-square&amp;labelColor=201726"></a>
+  <a href="#download"><img alt="Windows x64 and macOS downloads" src="https://img.shields.io/badge/platform-Windows%20x64%20%7C%20macOS-0078D4?style=flat-square&amp;labelColor=17202A"></a>
+  <a href="#download"><img alt="VST3, AU and Standalone downloads" src="https://img.shields.io/badge/formats-VST3%20%7C%20AU%20%7C%20Standalone-FF0051?style=flat-square&amp;labelColor=28171D"></a>
   <a href="https://github.com/juce-framework/JUCE/releases/tag/8.0.17-security"><img alt="JUCE 8.0.17-security" src="https://img.shields.io/badge/JUCE-8.0.17--security-00A8B5?style=flat-square&amp;labelColor=152326"></a>
   <a href="CMakeLists.txt"><img alt="C++17 project definition" src="https://img.shields.io/badge/C%2B%2B-17-F0A030?style=flat-square&amp;labelColor=282116"></a>
   <a href="LICENSE"><img alt="GNU AGPL v3 license" src="https://img.shields.io/badge/license-AGPL%203.0-7ED321?style=flat-square&amp;labelColor=182519&amp;logo=gnu&amp;logoColor=white"></a>
@@ -72,21 +72,27 @@ Factory and user presets share one browser, matrix, and real-time search system.
 
 ## Download
 
-### [Windows installer](https://github.com/lew0nn/voidworm/releases/download/v1.2.0/VOIDWORM-1.2.0-Windows-x64-Setup.exe)
+### [Windows installer](https://github.com/lew0nn/voidworm/releases/download/v1.2.1/VOIDWORM-1.2.1-Windows-x64-Setup.exe)
 
 Installs the VST3 plug-in, the Standalone application, or both.
 
-### [MSI installer](https://github.com/lew0nn/voidworm/releases/download/v1.2.0/VOIDWORM-1.2.0-Windows-x64.msi)
+### [MSI installer](https://github.com/lew0nn/voidworm/releases/download/v1.2.1/VOIDWORM-1.2.1-Windows-x64.msi)
 
 Installs both the VST3 plug-in and Standalone application through Windows Installer.
 
-### [VST3](https://github.com/lew0nn/voidworm/releases/download/v1.2.0/VOIDWORM-1.2.0-Windows-x64-VST3.zip)
+### [VST3](https://github.com/lew0nn/voidworm/releases/download/v1.2.1/VOIDWORM-1.2.1-Windows-x64-VST3.zip)
 
 The complete `VOIDWORM.vst3` bundle for Windows x64 hosts.
 
-### [Standalone](https://github.com/lew0nn/voidworm/releases/download/v1.2.0/VOIDWORM-1.2.0-Windows-x64-Standalone.zip)
+### [Standalone](https://github.com/lew0nn/voidworm/releases/download/v1.2.1/VOIDWORM-1.2.1-Windows-x64-Standalone.zip)
 
 Runs VOIDWORM without a DAW and includes integrated Audio/MIDI device settings, with ASIO drivers alongside Windows Audio.
+
+### [macOS installer](https://github.com/lew0nn/voidworm/releases/download/v1.2.1/VOIDWORM-1.2.1-macOS.dmg)
+
+One installer for the AU, the VST3 and the standalone app; Customize lets you leave any of them out.
+Universal (Apple Silicon and Intel), macOS 10.13 or later. If macOS says it can't check the installer, open System Settings,
+Privacy & Security, scroll down and press Open Anyway.
 
 ## Technical details
 
@@ -196,4 +202,4 @@ Built with C++17, JUCE 8.0.17-security, and CMake.
 
 <p align="center"><sub>Copyright © 2026 lewonn / LWNX DSP.</sub></p>
 
-<p align="center"><strong>VOIDWORM 1.2.0 · LWNX DSP</strong></p>
+<p align="center"><strong>VOIDWORM 1.2.1 · LWNX DSP</strong></p>
